@@ -30,7 +30,7 @@ function Header() {
 
           {/* RIGHT — Navigation Icons & Logout */}
           <div className="flex items-center space-x-6 text-sm">
-            <Link to="/adminhome" className="hover:text-green-300">
+            <Link to="/" className="hover:text-green-300">
               Home
             </Link>
            
